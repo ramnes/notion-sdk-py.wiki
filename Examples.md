@@ -52,11 +52,12 @@ my_database_id = search_database['results'][0]['id']
 # this is a bit useless since we already have the database id
 my_database = notion.databases.retrieve(database_id=my_database_id).json()
 
-# this will create 3 pages and show us how to set the 
-# content of column
+# this will create 3 pages
 for page_id in range(1, 4):
     rand_page_type = random.choice(['Animal', 'Vegetal'])
 
+    # set how other properties types here:
+    # https://developers.notion.com/reference/database#database-property
     new_page_props = {
         'Name': {'title': [{'text': {'content': f"My Page of {rand_page_type} {page_id}"}}]},
         'Value': {'number': page_id},
