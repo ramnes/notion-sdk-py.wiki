@@ -1,4 +1,4 @@
-# Examples of using Notion SDK for Python [WIP]
+# Examples of using Notion SDK for Python
 
 To play with this examples we expect that you've followed the instructions for `notion-sdk-py`'s [instalation](https://github.com/ramnes/notion-sdk-py#installation) and [usage](https://github.com/ramnes/notion-sdk-py#usage).
 
@@ -6,15 +6,17 @@ To play with this examples we expect that you've followed the instructions for `
 
 To reproduce this CRUD example:
 
-- create a Database in Notion with title: Test Notion SDK for Python Database
-- on the "Tags" column create two labels: Animal, Vegetal
-- create a new column called `Link` of type `URL`
-- create a new column called `Value` of type `Number`
+- create a Database in Notion with title: Test Notion SDK for Python Database;
+- on the "Tags" column create two labels: `Animal`, `Vegetal`;
+- create a new column called `Link` of type `URL`;
+- create a new column called `Value` of type `Number`;
+- delete the blank lines from database;
 
 Then follow this steps to create pages on a database:
 
+- authenticate with secret token
 - search for database by its name
-- create each page using a `for` loop
+- create some pages using a `for` loop
   - basic check for `error` or `success`
 
 
@@ -47,8 +49,11 @@ print(" found!")
 
 my_database_id = search_database['results'][0]['id']
 
+# this is a bit useless since we already have the database id
 my_database = notion.databases.retrieve(database_id=my_database_id).json()
 
+# this will create 3 pages and show us how to set the 
+# content of column
 for page_id in range(1, 4):
     rand_page_type = random.choice(['Animal', 'Vegetal'])
 
