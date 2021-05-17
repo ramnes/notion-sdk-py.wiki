@@ -1,2 +1,2 @@
-# Examples of using Notion SDK for Python
+# Examples of using Notion SDK for Python [WIP]
 
