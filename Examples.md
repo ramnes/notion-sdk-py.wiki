@@ -39,7 +39,7 @@ search_database = notion.search(**{
     'query': NOTION_DATABASE_NAME,
     'property': 'object',
     'value': 'database'
-}).json()
+})
 
 if len(search_database['results']) == 0:
     print(" not found!")
@@ -50,7 +50,7 @@ print(" found!")
 my_database_id = search_database['results'][0]['id']
 
 # this is a bit useless since we already have the database id
-my_database = notion.databases.retrieve(database_id=my_database_id).json()
+my_database = notion.databases.retrieve(database_id=my_database_id)
 
 # this will create 3 pages
 for page_id in range(1, 4):
@@ -68,7 +68,7 @@ for page_id in range(1, 4):
     notion_page = notion.pages.create(
         parent={'database_id': my_database['id']},
         properties=new_page_props
-    ).json()
+    )
 
     if notion_page['object'] == 'error':
         print("ERROR", notion_page['message'])
@@ -78,7 +78,7 @@ for page_id in range(1, 4):
 
 ```
 
-You should got an output like this:
+You should get an output like this:
 
     Searching database 'Test Notion SDK for Python Database' ... found!
     Page for Vegetal 1 created with id ac0dc8ba-2ac8-42b1-9eb6-afbeabf36576
