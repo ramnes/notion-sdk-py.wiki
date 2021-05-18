@@ -1,6 +1,6 @@
 # Examples of using Notion SDK for Python
 
-To play with this examples we expect that you've followed the instructions for `notion-sdk-py`'s [instalation](https://github.com/ramnes/notion-sdk-py#installation) and [usage](https://github.com/ramnes/notion-sdk-py#usage).
+To play with this examples we expect that you've followed the instructions for `notion-sdk-py`'s [installation](https://github.com/ramnes/notion-sdk-py#installation) and [usage](https://github.com/ramnes/notion-sdk-py#usage).
 
 ## CRUD
 
