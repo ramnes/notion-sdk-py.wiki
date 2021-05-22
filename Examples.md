@@ -1,6 +1,10 @@
 # Examples of using Notion SDK for Python
 
-To play with this examples we expect that you've followed the instructions for `notion-sdk-py`'s [installation](https://github.com/ramnes/notion-sdk-py#installation) and [usage](https://github.com/ramnes/notion-sdk-py#usage).
+To play with these examples we expect that you've followed the instructions for `notion-sdk-py`'s [installation](https://github.com/ramnes/notion-sdk-py#installation) and [usage](https://github.com/ramnes/notion-sdk-py#usage).
+
+- [Contents](#contents)
+  * [CRUD](#crud)
+  * [Other Examples](#other-examples)
 
 ## CRUD
 
@@ -98,3 +102,10 @@ If you get errors like this:
     ERROR mNNm is an invalid select option "Vegetal".
 
 back to start and check the "Tags" columns.
+
+## Other Examples
+
+These are real-world examples of projects people have built using this SDK. They could be more complicated and have other dependencies as well, but they showcase the kind of powerful applications and integrations you can build with notion-sdk-py.
+
+# [https://github.com/FruitVodka/notion-discord-book-recommendations](https://github.com/FruitVodka/notion-discord-book-recommendations)
+An application that looks up and aggregates book recommendations given on a Discord channel, and writes them to a Notion database.
