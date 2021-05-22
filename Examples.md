@@ -107,5 +107,5 @@ back to start and check the "Tags" columns.
 
 These are real-world examples of projects people have built using this SDK. They could be more complicated and have other dependencies as well, but they showcase the kind of powerful applications and integrations you can build with notion-sdk-py.
 
-# [notion-discord-book-recommendations](https://github.com/FruitVodka/notion-discord-book-recommendations)
+### [notion-discord-book-recommendations](https://github.com/FruitVodka/notion-discord-book-recommendations)
 An application that looks up and aggregates book recommendations given on a Discord channel, and writes them to a Notion database.
